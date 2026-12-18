@@ -53,6 +53,3 @@ If it’s on my GitHub, I can explain *why* it exists and *how* it works.
 
 Actively looking for backend or backend-heavy full-stack roles where I can
 build, reason, and grow alongside strong engineers.
-
-🔗 Portfolio: https://sumitchaurasiya.me  
-📫 Email: contact@sumitchaurasiya.me
